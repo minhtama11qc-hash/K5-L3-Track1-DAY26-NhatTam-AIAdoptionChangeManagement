@@ -1,6 +1,6 @@
 # Dashboard Hành Động v2 · Trợ lý code AI trong nhóm dự án phần mềm
 
-> **Trạng thái: bản nháp.** Chỗ ghi `[XÁC NHẬN]` cần nhóm kiểm tra lại. Xóa nhãn và dòng ghi chú này trước khi nộp.
+> **Trạng thái: bản nháp.** Nguyên nhân A1, A2 chưa được kiểm tra qua phỏng vấn. Xóa dòng ghi chú này trước khi nộp.
 
 ## 1. Phạm vi
 
@@ -9,14 +9,14 @@
 | Mục | Nội dung |
 |---|---|
 | Công cụ AI | Claude Code, chỉ xét chức năng sinh, sửa và giải thích code |
-| Nhóm người dùng chính | Học viên viết code trong một nhóm dự án phần mềm 5 người |
+| Nhóm người dùng chính | Học viên viết code trong một nhóm dự án phần mềm 4 người |
 | Bối cảnh quan sát | Nhóm NhatTam (2 người, lab K5-L3-Track 1) phân tích lịch sử pull request (PR) của dự án. Kỳ quan sát: PR được merge từ 20/11/2026 đến 09/12/2026 |
 | Quan hệ với dự án | Một thành viên NhatTam cũng viết code trong dự án. Dữ liệu được phép dùng ở dạng ẩn danh |
 | Người review | Quy định của dự án yêu cầu một người khác người viết duyệt PR. Trong kỳ quan sát, chưa có review của người được ghi lại ở ca nào; chỉ có bot nhận xét tự động |
 | Người thực hiện merge | Chính người mở PR hoặc một thành viên khác |
-| Người quyết định quy trình merge | Trưởng dự án `[XÁC NHẬN]` |
-| Người chịu trách nhiệm dữ liệu | Trưởng dự án: quản lý quyền truy cập repo và khóa API `[XÁC NHẬN]` |
-| Người nhận ca chuyển cấp | Trưởng dự án `[XÁC NHẬN]` |
+| Người quyết định quy trình merge | Trưởng dự án: người giữ vai trò trưởng nhóm kỹ thuật trong tài liệu phân công, phụ trách repo, CI và đôn đốc PR |
+| Người chịu trách nhiệm dữ liệu | Tài liệu dự án chưa ghi rõ. Quyền quản trị repo thuộc tổ chức chủ quản, cả 4 thành viên viết code chỉ có quyền ghi. Đề xuất trưởng dự án làm đầu mối về quyền truy cập và khóa API |
+| Người nhận ca chuyển cấp | Tài liệu dự án chưa ghi rõ. Đề xuất trưởng dự án |
 | Mục tiêu công việc | Code đáp ứng yêu cầu của phần việc, chạy được trên nhánh chung và có người ngoài người viết hiểu, kiểm tra được |
 
 ### 1.2 Workflow trong phạm vi
@@ -81,7 +81,7 @@ Ba workflow được tách vì có sự kiện bắt đầu và đầu ra riêng
 
 | Vùng | Tín hiệu đã thấy (kỳ 20/11–09/12/2026, 19 PR có code) | Điều chưa biết | Trạng thái |
 |---|---|---|---|
-| **Sẵn sàng** | Dự án đã có quy định từ 19/11 (không đẩy thẳng lên nhánh chính, cần CI đạt và 1 người khác duyệt); mục tiêu công việc và phạm vi rõ. Tuy nhiên gói GitHub hiện tại không bật được bảo vệ nhánh cho repo riêng tư, và CI chỉ chạy trên nhánh phát hành (7/19 PR vào nhánh tích hợp không có CI). | Chưa xác nhận chính thức vai trò trưởng dự án ở mục 1.1 (`[XÁC NHẬN]`) và chưa rõ liệu nhóm có thống nhất khung giờ trực review được hay không. | **Có tín hiệu** |
+| **Sẵn sàng** | Dự án đã có quy định từ 19/11 (không đẩy thẳng lên nhánh chính, cần CI đạt và 1 người khác duyệt); mục tiêu công việc và phạm vi rõ. Tuy nhiên gói GitHub hiện tại không bật được bảo vệ nhánh cho repo riêng tư, và CI chỉ chạy trên nhánh phát hành (7/19 PR vào nhánh tích hợp không có CI). | Tài liệu dự án chưa ghi ai chịu trách nhiệm về khóa API và nhận ca chuyển cấp (mục 1.1); chưa rõ liệu nhóm có thống nhất khung giờ trực review được hay không. | **Có tín hiệu** |
 | **Workflow** | 13/19 PR (6/9 PR có Claude Code) do chính người mở tự merge; 9/19 PR (3/9 PR có Claude Code) tự merge trong vòng 5 phút sau khi mở; chỉ 3/19 PR được chỉ định người review trên GitHub; bảng phân công reviewer ban đầu chỉ lập cho 16 PR đến 22/11. | Chưa rõ người viết có gửi nhờ xem qua chat/trực tiếp trước khi tự merge hay không; chưa đo được thời gian chờ review (`M4`). | **Có tín hiệu** |
 | **Con người** | Dù đã có quy định duyệt PR và bảng phân công giai đoạn đầu, 0/19 PR có review của người được ghi lại. | Chưa phỏng vấn thành viên nên chưa biết bỏ qua review là do thiếu thời gian/áp lực hạn nộp, ngại làm chậm người khác, hay không quen đọc code do AI sinh. | **Chưa đủ dữ liệu** |
 | **Tin cậy** | 0/19 PR có người duyệt trên GitHub (9/9 PR có Claude Code chỉ có bot nhận xét tự động); chỉ 3/19 PR (2/9 PR có Claude Code) merge khi CI đã đạt (8 PR merge trước khi CI chạy xong, 1 PR merge khi CI đã báo lỗi). | Chưa đo được số lỗi thật lọt vào nhánh chung do thiếu review và chưa đo tỷ lệ PR có Claude Code đạt ngay vòng review đầu (`M1`). | **Có tín hiệu** |
@@ -95,7 +95,7 @@ Dự án đã có quy định: không đẩy thẳng lên nhánh chính, mỗi P
 
 | Mã | Nguyên nhân gốc | Bằng chứng (19 PR có code, merge từ 20/11 đến 09/12/2026) | Chỗ chưa chắc |
 |---|---|---|---|
-| **A1** | Không có cơ chế giữ quy định duyệt: người viết tự merge được, và phần lớn PR không có người review được chỉ định | Quy định có từ 19/11, trước kỳ quan sát, nhưng 0/19 PR có review của người. Chỉ 3/19 PR được chỉ định người review trên GitHub. Bảng phân công reviewer chỉ lập cho 16 PR dự kiến ban đầu, hạn đến 22/11, và cả các PR trong giai đoạn đó cũng không có review. Hai nhánh chung không bật bảo vệ nhánh | Có thể nhóm đã xem code qua chat. Có thể áp lực hạn nộp cũng góp phần. Cần phỏng vấn |
+| **A1** | Không có cơ chế giữ quy định duyệt: người viết tự merge được, và phần lớn PR không có người review được chỉ định | Quy định có từ 19/11, trước kỳ quan sát, nhưng 0/19 PR có review của người. Chỉ 3/19 PR được chỉ định người review trên GitHub. Bảng phân công reviewer chỉ lập cho 16 PR dự kiến ban đầu, hạn đến 22/11, và cả các PR trong giai đoạn đó cũng không có review. Hai nhánh chung không bật bảo vệ nhánh | Cả 3 PR có chỉ định người review đều do chính người đó merge, nên có thể họ đã xem mà không ghi lại. Tài liệu dự án cũng khuyến khích merge ngay khi làm xong và đặt mục tiêu số PR được merge, nên áp lực tốc độ có thể góp phần. Cần phỏng vấn |
 | **A2** | Kết quả kiểm tra tự động không có mặt lúc quyết định merge | CI chỉ chạy cho PR vào nhánh phát hành: 7/19 PR vào nhánh tích hợp không có CI trên PR. Trong 12 PR còn lại, 8 PR merge trước khi CI chạy xong và 1 PR merge khi CI đã báo lỗi. Chỉ 3/19 PR merge khi CI đã đạt | Người viết có thể đã tự chạy test ở máy mình; kết quả đó do người viết tự khai |
 
 A1 và A2 giải thích triệu chứng: khi không có ai được giao duyệt và cũng không có kết quả kiểm tra để chờ, người viết có thể merge ngay. Riêng 9 PR có ghi nhận Claude Code: 2/9 được chỉ định người review, 2/9 merge khi CI đã đạt.
@@ -131,7 +131,7 @@ Chưa dùng ADKAR vì chưa phỏng vấn, chưa có căn cứ để nói thành
 | **A1** | Merge khi chưa có review của người · Tin cậy, Workflow · W3 | Không có cơ chế giữ quy định duyệt | **Người review là người bấm merge.** Mỗi PR có code phải ghi một người review khác người viết ngay khi mở, theo lịch trực tuần. Chỉ phân công là chưa đủ: giai đoạn đầu đã có bảng phân công mà vẫn không có review, nên phải chuyển cả quyền merge | Trưởng dự án lập lịch; người review thực hiện | Mẫu PR có ô người review; lịch trực có người chính và dự phòng; mọi PR mới đều có người nhận | M1, M2, M4 |
 | **A2** | Merge khi chưa có kết quả kiểm tra · Tin cậy · W3 | CI không chạy cho nhánh tích hợp, hoặc chạy xong sau khi đã merge | **Chạy CI cho PR vào cả hai nhánh chung, chỉ merge khi CI đã đạt** | Người phụ trách CI | Một PR thử vào mỗi nhánh đều hiện kết quả CI trước khi merge | M1, M3 |
 
-**Giới hạn khi triển khai:** gói GitHub hiện tại của dự án không cho đặt quy tắc chặn merge trên repo riêng tư. Vì vậy can thiệp A1 dựa vào phân công và kiểm đếm hằng tuần, không dựa vào khóa kỹ thuật. Nếu sau này nâng gói, bật bảo vệ nhánh là việc hỗ trợ thêm.
+**Giới hạn khi triển khai:** gói GitHub hiện tại của dự án không cho đặt quy tắc chặn merge trên repo riêng tư. Vì vậy can thiệp A1 dựa vào phân công và kiểm đếm hằng tuần, không dựa vào khóa kỹ thuật. Nếu sau này tổ chức chủ quản nâng gói và bật bảo vệ nhánh thì đó là việc hỗ trợ thêm; thành viên dự án không tự bật được vì không có quyền quản trị.
 
 **Mã chỉ số đề xuất, người B chốt công thức và ngưỡng ở Khối B:**
 
@@ -194,7 +194,7 @@ Chưa dùng ADKAR vì chưa phỏng vấn, chưa có căn cứ để nói thành
 
 | Thời điểm | Kiểm soát | Người chịu trách nhiệm | Dấu hiệu theo dõi |
 |---|---|---|---|
-| **Trước khi AI xử lý** | Không đưa khóa API, dữ liệu cá nhân hoặc dữ liệu thật cho AI. Phần việc phải có tiêu chí hoàn thành; chưa có thì chưa giao cho AI | Người viết; trưởng dự án quản lý quyền truy cập | Số PR bị trả lại vì thiếu yêu cầu; số sự cố lộ dữ liệu, mục tiêu là 0 |
+| **Trước khi AI xử lý** | Không đưa khóa API, dữ liệu cá nhân hoặc dữ liệu thật cho AI. Phần việc phải có tiêu chí hoàn thành; chưa có thì chưa giao cho AI | Người viết; trưởng dự án làm đầu mối về quyền truy cập | Số PR bị trả lại vì thiếu yêu cầu; số sự cố lộ dữ liệu, mục tiêu là 0 |
 | **Khi có đầu ra AI** | CI đạt, một người khác duyệt, người viết giải thích được phần AI viết. Thiếu một điều kiện thì không merge | Người review | M1, M2, M3 |
 | **Sau khi dùng đầu ra** | Mỗi tuần trưởng dự án đếm PR thiếu duyệt hoặc thiếu CI, và xem lại 2 PR đã merge có AI hỗ trợ. Lỗi được ghi kèm PR gây ra lỗi | Trưởng dự án | Số lỗi lọt vào nhánh chung, thời gian từ lúc báo đến lúc đóng |
 
