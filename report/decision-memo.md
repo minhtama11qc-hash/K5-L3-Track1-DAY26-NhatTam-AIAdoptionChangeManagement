@@ -42,9 +42,11 @@ Nếu AI sai, hoặc người viết không giải thích được code, PR bị
 
 Lý do chính để chọn Sửa là **M2 = 0/19**, so với ngưỡng 80% ở ngày 30. M3 = 3/19 cũng còn xa ngưỡng 90% ở ngày 60. Việc merge nhanh không phủ định kết luận này, vì chất lượng và rủi ro được ưu tiên hơn tốc độ. M1 (tỷ lệ PR có Claude Code đạt ở vòng review đầu) và M4 (thời gian chờ review) **chưa đo**.
 
-| Chuyển sang | Khi nào |
+| Quyết định ở mốc sau | Khi nào |
 |---|---|
-| **Tiếp tục** | Ngày 60 và 90: M2 và M3 ≥ 90%, M4 ≤ 4 giờ, M1 đã có baseline và không giảm, không có sự cố dữ liệu. Mỗi kỳ có ít nhất 5 PR. Chỉ chuẩn hóa cho toàn dự án sau ngày 90 |
+| **Tiếp tục thử nghiệm** | Ngày 30: M2 ≥ 80% trên PR có Claude Code, CI có kết quả trên cả hai nhánh, phỏng vấn không bác bỏ A1, A2. Ngày 60: M2 và M3 ≥ 90%, M4 ≤ 4 giờ, M1 đã có baseline và ≥ 50% |
+| **Tiếp tục và chuẩn hóa** cho toàn dự án | Ngày 90: M2 và M3 ≥ 90% trong 4 tuần liên tiếp, M4 ≤ 4 giờ, M1 không giảm so với ngày 60, có người vận hành lịch trực |
+| **Vẫn là Sửa** | Không chạm điều kiện Dừng nhưng thiếu bất kỳ điều kiện nào của mốc đang xét, hoặc kỳ đo có dưới 5 PR |
 | **Dừng** cho loại việc có rủi ro | Ngay khi lộ khóa API hoặc dữ liệu thật, hoặc cùng một loại lỗi AI lọt vào nhánh chung 2 lần trong 30 ngày; hoặc đến ngày 90 mà M2 hay M3 < 70%. Khi dừng, làm thủ công, và chỉ mở lại khi đã có test chặn lỗi và trưởng dự án duyệt |
 
 ## 5. Việc tiếp theo
