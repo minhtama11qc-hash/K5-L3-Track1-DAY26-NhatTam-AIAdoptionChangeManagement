@@ -20,6 +20,6 @@
 
 ### ChuVanNhat-2A202603848
 
-- **Công việc đã làm:** Quét năm vùng chẩn đoán dựa trên dữ liệu 19 PR của dự án; rà soát mạch nguyên nhân A1–A2 với bằng chứng; xây dựng Khối B (định nghĩa công thức, baseline/kế hoạch đo, target, ngưỡng kích hoạt, nguồn dữ liệu, owner và hành động khi xấu cho M1–M4); viết luật quyết định Tiếp tục/Sửa/Dừng với quy tắc ưu tiên an toàn dữ liệu và chất lượng khi chỉ số trái chiều; nối mạch A1–A2 sang M1–M4.
-- **Minh chứng:** `report/dashboard-v2.md` mục 2.1, 7 và 8
+- **Công việc đã làm:** Quét năm vùng chẩn đoán dựa trên dữ liệu 19 PR của dự án; rà soát mạch nguyên nhân A1–A2 với bằng chứng; xây dựng Khối B (định nghĩa công thức, baseline/kế hoạch đo, target, ngưỡng kích hoạt, nguồn dữ liệu, owner và hành động khi xấu cho M1–M4); viết luật quyết định Tiếp tục/Sửa/Dừng với quy tắc ưu tiên an toàn dữ liệu và chất lượng khi chỉ số trái chiều; nối mạch A1–A2 sang M1–M4; soát chéo `report/decision-memo.md` với `report/dashboard-v2.md` và cập nhật mục Sử dụng AI cho phần B.
+- **Minh chứng:** `report/dashboard-v2.md` mục 2.1, 7 và 8; `report/decision-memo.md` mục Sử dụng AI; commit `21ae0e3`
 - **Điều đã học:** Không thể đánh giá adoption chỉ bằng số lượt dùng AI hay tốc độ merge; khi thiếu dữ liệu cho chỉ số mới (M1, M4) cần ghi rõ trạng thái chưa đo kèm kế hoạch đo và đặt rõ luật ưu tiên chất lượng/rủi ro trước tốc độ để tránh duyệt cho có.

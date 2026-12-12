@@ -62,6 +62,6 @@ Các mốc giả định trưởng dự án đồng ý bắt đầu ngày 15/12/
 
 ## Sử dụng AI
 
-- **Dùng vào việc gì:** Claude Code đếm số liệu từ lịch sử PR, đối chiếu tài liệu dự án, soạn nháp phần Phạm vi, phần A của dashboard và memo này.
-- **Đã giữ hoặc sửa gì:** bỏ triệu chứng ban đầu "phải sửa lại code AI", vì thành viên xác nhận ca minh họa là nâng cấp, không phải sửa lỗi. Sửa số người của dự án từ 5 thành 4 sau khi đối chiếu tài liệu. Các ngưỡng và thời hạn là đề xuất, chưa được thử.
-- **Đã kiểm lại thế nào:** đếm lại sau khi siết quy tắc nhận diện PR có Claude Code, loại PR đồng bộ nhánh và PR không có code. [Hai thành viên ghi thêm phần tự đối chiếu của mình; Nhật ghi công cụ AI đã dùng cho phần B, nếu có]
+- **Dùng vào việc gì:** Claude Code đếm số liệu từ lịch sử PR, đối chiếu tài liệu dự án, soạn nháp phần Phạm vi, phần A của dashboard và memo này. Antigravity (Gemini) hỗ trợ rà đề bài/rubric, soạn nháp phần B của dashboard (mục 2.1, 7 và 8) và hỗ trợ soát chéo memo với dashboard.
+- **Đã giữ hoặc sửa gì:** bỏ triệu chứng ban đầu "phải sửa lại code AI", vì thành viên xác nhận ca minh họa là nâng cấp, không phải sửa lỗi. Sửa số người của dự án từ 5 thành 4 sau khi đối chiếu tài liệu. Đồng bộ lại phần B theo đúng dữ liệu 19 PR và 4 mã chỉ số M1–M4 đã chốt thay vì bản nháp ban đầu. Các ngưỡng và thời hạn là đề xuất, chưa được thử.
+- **Đã kiểm lại thế nào:** Tâm đếm lại sau khi siết quy tắc nhận diện PR có Claude Code, loại PR đồng bộ nhánh và PR không có code. Nhật đối chiếu chéo toàn bộ mã A1–A2, M1–M4, số liệu (0/19, 3/19, 13/19, 2/9), trạng thái chưa đo (M1, M4) và ngưỡng Tiếp tục/Sửa/Dừng giữa memo và dashboard theo `RUBRIC.md`.
