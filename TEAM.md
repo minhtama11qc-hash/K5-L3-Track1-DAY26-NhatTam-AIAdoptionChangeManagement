@@ -7,16 +7,16 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 |---:|---|---|---|---|
-| 1 | Phạm Minh Tâm | 2A202604097 | Nhóm trưởng · Workflow và giải pháp | Khóa phạm vi; framework, can thiệp, AS-IS/TO-BE, kiểm soát và bàn giao, lộ trình 30–60–90; viết memo; nộp link fork |
-| 2 | Chu Văn Nhật | 2A202603848 | Thành viên · Bằng chứng và đo lường | Quét năm vùng, rà nguyên nhân và bằng chứng; Khối B (chỉ số M1–M4); luật Tiếp tục/Sửa/Dừng; soát memo với dashboard |
+| 1 | Phạm Minh Tâm | 2A202604097 | Nhóm trưởng · Workflow và giải pháp (người A) | Khóa phạm vi; framework, can thiệp, AS-IS/TO-BE, kiểm soát và bàn giao, lộ trình 30–60–90; viết memo; nộp link fork |
+| 2 | Chu Văn Nhật | 2A202603848 | Thành viên · Bằng chứng và đo lường (người B) | Quét năm vùng, rà nguyên nhân và bằng chứng; Khối B (chỉ số M1–M4); luật Tiếp tục/Sửa/Dừng; soát memo với dashboard |
 
 ## INDIVIDUAL — Đóng góp của từng thành viên
 
 ### PhamMinhTam-2A202604097
 
-- **Công việc đã làm:** Chọn tình huống và cung cấp ca thật từ dự án đang tham gia; xác nhận quyền dùng dữ liệu ẩn danh và lý do của lần làm lại giao diện. Dùng Claude Code để đếm số liệu từ lịch sử pull request và soạn nháp phần Phạm vi, nguyên nhân đề xuất, can thiệp, workflow trước/sau, kiểm soát và lộ trình.
-- **Minh chứng:** `report/dashboard-v2.md` mục 1, 2.2 và 3–6; commit `ee52501`, `88ff299`
-- **Điều đã học:** [Tâm tự viết]
+- **Công việc đã làm:** Chọn tình huống và cung cấp ca thật từ dự án đang tham gia; xác nhận quyền dùng dữ liệu ẩn danh và lý do của lần làm lại giao diện. Dùng Claude Code để đếm số liệu từ lịch sử pull request và soạn nháp phần Phạm vi, nguyên nhân đề xuất, can thiệp, workflow trước/sau, kiểm soát, lộ trình và memo quyết định.
+- **Minh chứng:** `report/dashboard-v2.md` mục 1, 2.2 và 3–6; `report/decision-memo.md`; commit `88ff299`, `10485bc`, `16316ae`
+- **Điều đã học:** Có quy định chưa có nghĩa là cách làm việc đã thay đổi: dự án yêu cầu một người khác duyệt PR từ đầu, nhưng 0/19 PR có review được ghi lại, trong đó có cả PR mình tự merge. Mình cũng học được cách để bằng chứng dẫn dắt kết luận: ban đầu nhóm cho rằng vấn đề là phải sửa lại code AI, nhưng ca thật chỉ là nâng cấp, nên nhóm phải đổi triệu chứng. Khi làm tiếp dự án, mình sẽ ghi tên người review ngay lúc mở PR và không tự merge code do Claude Code hỗ trợ viết.
 
 ### ChuVanNhat-2A202603848
 

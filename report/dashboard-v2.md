@@ -1,7 +1,5 @@
 # Dashboard Hành Động v2 · Trợ lý code AI trong nhóm dự án phần mềm
 
-> **Trạng thái: bản nháp.** Nguyên nhân A1, A2 chưa được kiểm tra qua phỏng vấn. Xóa dòng ghi chú này trước khi nộp.
-
 ## 1. Phạm vi
 
 ### 1.1 Công cụ, người dùng và mục tiêu công việc
@@ -11,7 +9,7 @@
 | Công cụ AI | Claude Code, chỉ xét chức năng sinh, sửa và giải thích code |
 | Nhóm người dùng chính | Học viên viết code trong một nhóm dự án phần mềm 4 người |
 | Bối cảnh quan sát | Nhóm NhatTam (2 người, lab K5-L3-Track 1) phân tích lịch sử pull request (PR) của dự án. Kỳ quan sát: PR được merge từ 20/11/2026 đến 09/12/2026 |
-| Quan hệ với dự án | Một thành viên NhatTam cũng viết code trong dự án. Dữ liệu được phép dùng ở dạng ẩn danh |
+| Quan hệ với dự án | Một thành viên NhatTam (người A) cũng viết code trong dự án. Người A và người B được phân công trong [TEAM.md](../TEAM.md). Dữ liệu được phép dùng ở dạng ẩn danh |
 | Người review | Quy định của dự án yêu cầu một người khác người viết duyệt PR. Trong kỳ quan sát, chưa có review của người được ghi lại ở ca nào; chỉ có bot nhận xét tự động |
 | Người thực hiện merge | Chính người mở PR hoặc một thành viên khác |
 | Người quyết định quy trình merge | Trưởng dự án: người giữ vai trò trưởng nhóm kỹ thuật trong tài liệu phân công, phụ trách repo, CI và đôn đốc PR |
@@ -89,7 +87,7 @@ Ba workflow được tách vì có sự kiện bắt đầu và đầu ra riêng
 
 ### 2.2 Nguyên nhân gốc
 
-*Bản đề xuất của người A, dùng làm căn cứ thiết kế. Hai người chốt lại sau khi quét năm vùng và phỏng vấn.*
+*Hai nguyên nhân dựa trên dữ liệu PR và tài liệu dự án, chưa được kiểm tra qua phỏng vấn. Phỏng vấn là việc phải làm ở chặng 0–30 ngày.*
 
 Dự án đã có quy định: không đẩy thẳng lên nhánh chính, mỗi PR cần kiểm tra tự động (CI) đạt và một người khác duyệt. Vì vậy vấn đề không phải là thiếu quy định, mà là quy định không được giữ ở thời điểm merge.
 
